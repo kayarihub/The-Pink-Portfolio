@@ -9,6 +9,8 @@
 
 *Where beauty meets business intelligence.*
 
+[![Launch Live Dashboard](https://img.shields.io/badge/Launch-Live_Dashboard-852D50?style=for-the-badge&logo=streamlit&logoColor=white)](https://the-pink-portfolio-n8ig4d7fncmvnwxzcuyrsq.streamlit.app/)
+
 </div>
 
 ## 🎀 The concept
